@@ -23,7 +23,7 @@ canvas {
   display: inline-block;
   width: 430px;
   height: 450px;
-  margin: 10px;
+  margin: 20px;
   background-color: #cdcdab;
   color: rgb(0, 0, 0);
   text-decoration: none;
@@ -33,7 +33,12 @@ canvas {
   padding: 20px;
 }
 
-.header {
+.inventory {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+}
+.head {
   list-style-type: none;
   display: flex;
 }

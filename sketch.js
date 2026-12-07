@@ -1,7 +1,7 @@
 //Array of images to draw from
-let images = ['/Assets/Images/TemplateImages/TemplateImage1.png', '/Assets/Images/TemplateImages/TemplateImage2.png'];
+let images = ['./Assets/Images/TemplateImages/TemplateImage1.png', './Assets/Images/TemplateImages/TemplateImage2.png'];
 //Array of links to their respective pages
-let links = ['/Projects/ProjectPages/template.html', '/Projects/ProjectPages/template.html'];
+let links = ['./Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html'];
 //Array of numbers for randomly picking images and links that correlate
 let numbers = [0, 1];
 //X & Y Coordinates and width of each image
@@ -56,7 +56,7 @@ function mouseClicked() {
     }
   }
 
-  if ((picture2[0]-image2.width/2) < mouseX && mouseX < (picture1[0]+image2.width/2)) {
+  if ((picture2[0]-image2.width/2) < mouseX && mouseX < (picture2[0]+image2.width/2)) {
     if ((picture2[1]-image2.height/2) < mouseY && mouseY < (picture2[1]+image2.height/2)) {
       window.open(link2);
     }
