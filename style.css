@@ -2,12 +2,27 @@ html, body {
   margin: 0;
   padding: 0;
 }
+
 canvas {
   display: block;
   margin: auto;
   padding: 30px;
 }
 
+@font-face {
+  font-family: 'Tangerine';
+  src: url(./Assets/Fonts/Tangerine/Tangerine-Bold.ttf);
+}
+
+@font-face {
+  font-family: 'Garamond';
+  src: url(./Assets/Fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf)
+}
+
+@font-face {
+  font-family: 'Caslon';
+  src: url(./Assets/Fonts/Libre_Caslon_Text/LibreCaslonText-Bold.ttf);
+}
 .navButton {
   display: inline-block;
   padding: 10px 20px;
@@ -17,6 +32,7 @@ canvas {
   text-decoration: none;
   border-radius: 5px;
   font-weight: bold;
+  font-family: 'Garamond';
 }
 
 .card {
@@ -27,7 +43,8 @@ canvas {
   background-color: #cdcdab;
   color: rgb(0, 0, 0);
   text-decoration: none;
-  border-radius: 5px;
+  border-radius: 10px;
+  font-family: 'Garamond';
   font-weight: bold;
   text-align: center;
   padding: 20px;
@@ -53,13 +70,69 @@ body {
   background-color: #F5F5EC;
 }
 
+h1 {
+  font-family: 'Caslon';
+  font-size: xx-large;
+  margin: 20px;
+}
+
 h2 {
   margin: 10px;
   align-content: center;
   color: #EED775;
+  font-family: 'Tangerine';
+  font-size: xx-large;
 }
 
+p {
+  font-family: 'Garamond';
+  font-size: large;
+  margin: 20px;
+  font-weight: 500;
+}
 .thumbnail {
   max-width: 90%;
   padding: 20px;
+}
+
+.contentBlock {
+  padding: 20px;
+  background-color: #cdcdab;
+  margin: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 40px;
+  margin: 10px;
+  background-color: #cdcdab;
+  color: #333333;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-family: 'Garamond';
+  font-size: large;
+}
+
+.contentBlockCentered {
+  display: grid;
+  justify-items: center;
+  padding: 50px 150px;
+  margin: 40px;
+  border-radius: 10px;
+  border-color: #cdcdab;
+  border-style: solid;
+  border-width: thick;
+}
+.bioImage {
+  max-width: 30%;
+  height: auto;
+  border-radius: 10px;
+  margin: 20px;
+}
+.centerElements {
+  display:flex;
+  justify-content: center;
 }
