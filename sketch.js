@@ -1,5 +1,5 @@
 //Array of images to draw from
-let images = ['./Assets/Images/TemplateImages/TemplateImage1.png', './Assets/Images/TemplateImages/TemplateImage2.png', './Assets/Images/TemplateImages/TemplateImage1.png', './Assets/Images/TemplateImages/TemplateImage2.png', './Assets/Images/TemplateImages/TemplateImage1.png', './Assets/Images/TemplateImages/TemplateImage2.png'];
+let images = ['./Assets/Artwork/TemplateImages/TemplateImage1.png', './Assets/Artwork/TemplateImages/TemplateImage2.png', './Assets/Artwork/TemplateImages/TemplateImage1.png', './Assets/Artwork/TemplateImages/TemplateImage2.png', './Assets/Artwork/TemplateImages/TemplateImage1.png', './Assets/Artwork/TemplateImages/TemplateImage2.png'];
 //Array of links to their respective pages
 let links = ['./Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html'];
 //Array of numbers for randomly picking images and links that correlate

@@ -86,7 +86,7 @@ h2 {
 
 p {
   font-family: 'Garamond';
-  font-size: large;
+  font-size: x-large;
   margin: 20px;
   font-weight: 500;
 }
@@ -135,4 +135,26 @@ p {
 .centerElements {
   display:flex;
   justify-content: center;
+}
+
+.spread {
+  display: flex;
+  justify-content: space-between;
+}
+
+.mainImage {
+  max-width: 90%;
+  display: block;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.smallImage {
+  max-width: 90%;
+  margin: auto;
+  margin-block: 30px;
 }
