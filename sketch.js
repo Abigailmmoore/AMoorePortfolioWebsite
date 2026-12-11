@@ -1,7 +1,7 @@
 //Array of images to draw from
-let images = ['./Assets/Artwork/TemplateImages/TemplateImage1.png', './Assets/Artwork/TemplateImages/TemplateImage2.png', './Assets/Artwork/TemplateImages/TemplateImage1.png', './Assets/Artwork/TemplateImages/TemplateImage2.png', './Assets/Artwork/TemplateImages/TemplateImage1.png', './Assets/Artwork/TemplateImages/TemplateImage2.png'];
+let images = ['./Assets/Artwork/Thunderbird Cover/ThunderbirdCover.PNG', './Assets/Artwork/Ruins of Former Ages/RuinsOfFormerAgesScreenshot.png', './Assets/Artwork/Fire Sword/FireSwordThumbnail.png', './Assets/Artwork/Story of a Lifetime/StoryOfALifetimeStill.png', './Assets/Artwork/Close Encounters of the Sibling Kind/CloseEncountersOfTheSiblingKind.png', './Assets/Artwork/Miniscule Cave Adventure/Screenshot 2026-11-03 at 2.23.31 PM.png'];
 //Array of links to their respective pages
-let links = ['./Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html', './Projects/ProjectPages/template.html'];
+let links = ['./Projects/ProjectPages/ThunderbirdCover.html', './Projects/ProjectPages/RoFA.html', './Projects/ProjectPages/FireSword.html', './Projects/ProjectPages/StoryoaLifetime.html', './Projects/ProjectPages/CEotSk.html', './Projects/ProjectPages/MCaveA.html'];
 //Array of numbers for randomly picking images and links that correlate
 let numbers = [0, 1, 2, 3, 4, 5];
 //X & Y Coordinates and width of each image
