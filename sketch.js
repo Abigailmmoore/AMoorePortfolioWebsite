@@ -5,16 +5,16 @@ let links = ['./Projects/ProjectPages/ThunderbirdCover.html', './Projects/Projec
 //Array of numbers for randomly picking images and links that correlate
 let numbers = [0, 1, 2, 3, 4, 5];
 //X & Y Coordinates and width of each image
-let picture1 = [310, 140, 384];
-let picture2 = [400, 400, 384];
-let picture3 = [310, 660, 384];
-let picture4 = [1090, 140, 384];
-let picture5 = [1000, 400, 384];
-let picture6 = [1090, 660, 384];
+let picture1 = [330, 190, 226];
+let picture2 = [420, 450, 226];
+let picture3 = [330, 700, 226];
+let picture4 = [1070, 190, 226];
+let picture5 = [980, 450, 226];
+let picture6 = [1070, 700, 226];
 
 async function setup() {
   //Create the Canvas
-  createCanvas(1400, 800);
+  createCanvas(1400, 900);
 
   //Center the image and rectangles
   imageMode(CENTER);
@@ -29,9 +29,13 @@ async function setup() {
   image4 = await loadImage(images[randomImage[3]]);
   image5 = await loadImage(images[randomImage[4]]);
   image6 = await loadImage(images[randomImage[5]]);
+  bookImage = await loadImage('./Assets/Artwork/LandingBookImage.png');
 
   //Background color
-  background(220);
+  background(245, 245, 236);
+
+  bookImage.resize(1500, 0);
+  image(bookImage, width/2, height/2);
 
   //Set up for drawing the frames
   fill(0,0,0,0);
@@ -39,29 +43,29 @@ async function setup() {
   strokeWeight(10);
 
   //Image 1
-  image1.resize(picture1[2], 0);
+  image1.resize(0, picture1[2]);
   image(image1, picture1[0], picture1[1]);
   rect(picture1[0], picture1[1], image1.width, image1.height);
 
   //Image 2
-  image2.resize(picture2[2], 0);
+  image2.resize(0, picture2[2]);
   image(image2, picture2[0], picture2[1]);
   rect(picture2[0], picture2[1], image2.width, image2.height);
 
   //Image 3
-  image3.resize(picture3[2], 0);
+  image3.resize(0, picture3[2]);
   image(image3, picture3[0], picture3[1]);
   rect(picture3[0], picture3[1], image3.width, image3.height);
 
-  image4.resize(picture4[2], 0);
+  image4.resize(0, picture4[2]);
   image(image4, picture4[0], picture4[1]);
   rect(picture4[0], picture4[1], image4.width, image4.height);
 
-  image5.resize(picture5[2], 0);
+  image5.resize(0, picture5[2]);
   image(image5, picture5[0], picture5[1]);
   rect(picture5[0], picture5[1], image5.width, image5.height);
 
-  image6.resize(picture6[2], 0);
+  image6.resize(0, picture6[2]);
   image(image6, picture6[0], picture6[1]);
   rect(picture6[0], picture6[1], image6.width, image6.height);
 

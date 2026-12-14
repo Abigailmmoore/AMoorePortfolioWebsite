@@ -90,6 +90,7 @@ p {
   margin: 20px;
   font-weight: 500;
 }
+
 .thumbnail {
   max-width: 90%;
   padding: 20px;
@@ -100,11 +101,10 @@ p {
   background-color: #cdcdab;
   margin: 20px;
   border-radius: 10px;
-  max-width: 500px;
 }
 
 .button {
-  display: inline-block;
+  display: block;
   padding: 10px 40px;
   margin: 10px;
   background-color: #cdcdab;
@@ -117,10 +117,12 @@ p {
 }
 
 .contentBlockCentered {
-  display: grid;
-  justify-items: center;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
   padding: 50px 150px;
   margin: 40px;
+  width: 800px;
   border-radius: 10px;
   border-color: #cdcdab;
   border-style: solid;
@@ -157,4 +159,12 @@ p {
   max-width: 90%;
   margin: auto;
   margin-block: 30px;
+}
+
+footer {
+  padding: 20px;
+  margin-top: 10px;
+  background-color: #cdcdab;
+  font-family: 'Garamond';
+  font-weight: 500;
 }
