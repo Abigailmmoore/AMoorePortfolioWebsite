@@ -8,6 +8,8 @@ EB Garamond by Georg Duffner, Octavio Pardo, https://fonts.google.com/specimen/E
 
 Libre Caslon Text by Impallari Type, https://fonts.google.com/specimen/Libre+Caslon+Text?preview.script=Latn
 
+
 All images drawn by me.
+
 
 All coding done by hand using only a search engine and my brain.
